@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    color: azure;
+   background: #833AB4;
+background: linear-gradient(90deg,rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+}
+.text-info{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 80px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    height: 70px;
+    gap: 8px;
+}
+h2{
+    text-align: center;
+    margin: 8px;
+}
+.container{
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    padding: 20px;
+    margin-top: 80px;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+input{
+    width: 450px;
+    height: 30px;
+    border: none;
+    border-radius: 4px;
+}
+
+button{
+    width: 100px;
+    height: 40px;
+    background: #833AB4;
+    color: azure;
+    border: none;
+    border-radius: 4px;
+
+
+}
+button:hover{
+    background:azure;
+    color: #833AB4;
+    cursor: pointer;
+}

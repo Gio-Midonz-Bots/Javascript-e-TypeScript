@@ -18,5 +18,3 @@ console.log(pessoa);
 //Verificar o tipo de variavél usua TYPEOF( nome da variavél);
 
 //operadores aritméticos, atribuição e incrimentos; -> OK
-
-let nome = readiine('Digite seu nome:');
