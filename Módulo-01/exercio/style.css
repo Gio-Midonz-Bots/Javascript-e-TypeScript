@@ -61,3 +61,11 @@ button:hover{
     color: #833AB4;
     cursor: pointer;
 }
+
+.resultado{
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    margin-top: 46px;
+    gap: 8px;
+}
