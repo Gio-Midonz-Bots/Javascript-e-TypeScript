@@ -1,0 +1,25 @@
+body{
+    background-color: #EBDFDD;
+    
+}
+.container{
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+button{
+    padding: 16px;
+    border-radius: 4px;
+    background: #EA8931;
+    color: #0E0708;
+    box-shadow: white 2px 2px;
+    border: none;
+}
+
+button:hover{
+    background: lightblue;
+}
