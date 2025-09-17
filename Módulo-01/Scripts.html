@@ -6,7 +6,7 @@
     <title>utilizando o prompt+Script</title>
 </head>
 <body>
-    <script>
+    <!-- <script>
         const nome = prompt('Digite o seu nome:');
         document.body.innerHTML += `Seu nome é: ${nome}<br />`;
         document.body.innerHTML += `Seu nome tem ${nome.length}<br />`;
@@ -16,6 +16,31 @@
         document.body.innerHTML += `As últimas 3 letras do seu nome são: ${nome.slice(-3, nome.length)}<br />`;
         document.body.innerHTML += `Seu nome com letras maiúsculas ${nome.toUpperCase()}<br />`;
         document.body.innerHTML += `Seu nome com letras minúsculas ${nome.toLocaleLowerCase()}<br />`;
-    </script>
+    </script> -->
+  <form>
+  <label for="acessorios">Escolha os acessórios:</label><br>
+  <select id="acessorios" name="acessorios" multiple size="3">
+    <option value="oculos">Óculos</option>
+    <option value="chapeu">Chapéu</option>
+    <option value="cinto">Cinto</option>
+  </select>
+</form>
+
+<style>
+  select {
+    width: 200px;
+    padding: 5px;
+    border: 1px solid #888;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: #f9f9f9;
+  }
+
+  option {
+    padding: 4px;
+  }
+</style>
+
 </body>
 </html>
